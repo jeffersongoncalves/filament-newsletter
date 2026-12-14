@@ -22,7 +22,6 @@ use JeffersonGoncalves\Newsletter\NewsletterServiceProvider;
 use JeffersonGoncalves\PestPluginDatabaseMigrations\LoadsPackageMigrations;
 use Livewire\LivewireServiceProvider;
 use Orchestra\Testbench\TestCase as Orchestra;
-use RyanChandler\BladeCaptureDirective\BladeCaptureDirectiveServiceProvider;
 use Spatie\MediaLibrary\MediaLibraryServiceProvider;
 
 abstract class TestCase extends Orchestra
@@ -35,7 +34,6 @@ abstract class TestCase extends Orchestra
             LivewireServiceProvider::class,
             BladeIconsServiceProvider::class,
             BladeHeroiconsServiceProvider::class,
-            BladeCaptureDirectiveServiceProvider::class,
             FilamentServiceProvider::class,
             FormsServiceProvider::class,
             SchemasServiceProvider::class,

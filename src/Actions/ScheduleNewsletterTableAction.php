@@ -19,7 +19,7 @@ class ScheduleNewsletterTableAction
             ->label(__('filament-newsletter::filament-newsletter.actions.schedule.label'))
             ->icon(Heroicon::OutlinedClock)
             ->modalHeading(__('filament-newsletter::filament-newsletter.actions.schedule.modal_heading'))
-            ->form([
+            ->schema([
                 DateTimePicker::make('scheduled_at')
                     ->label(__('filament-newsletter::filament-newsletter.actions.schedule.scheduled_at'))
                     ->native(false)
