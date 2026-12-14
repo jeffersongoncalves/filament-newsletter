@@ -19,7 +19,7 @@ class SendTestNewsletterTableAction
             ->label(__('filament-newsletter::filament-newsletter.actions.send_test.label'))
             ->icon(Heroicon::OutlinedPaperAirplane)
             ->modalHeading(__('filament-newsletter::filament-newsletter.actions.send_test.modal_heading'))
-            ->form([
+            ->schema([
                 TextInput::make('email')
                     ->label(__('filament-newsletter::filament-newsletter.actions.send_test.email'))
                     ->email()

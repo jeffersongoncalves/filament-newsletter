@@ -56,8 +56,7 @@ it('can render the edit newsletter page', function () {
     ]);
 
     Livewire::test(EditNewsletter::class, ['record' => $newsletter->getRouteKey()])
-        ->assertSuccessful()
-        ->assertFormSet(['content_markdown' => '# Hello']);
+        ->assertSuccessful()->assertSchemaStateSet(['content_markdown' => '# Hello'], 'form');
 });
 
 it('preserves html content when editing', function () {
@@ -70,6 +69,5 @@ it('preserves html content when editing', function () {
     ]);
 
     Livewire::test(EditNewsletter::class, ['record' => $newsletter->getRouteKey()])
-        ->assertSuccessful()
-        ->assertFormSet(['content_html' => '<p>Raw HTML body</p>']);
+        ->assertSuccessful()->assertSchemaStateSet(['content_html' => '<p>Raw HTML body</p>'], 'form');
 });
